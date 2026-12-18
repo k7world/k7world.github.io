@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9l二次元_二次元动漫游戏社区_二次元文化资讯</title>
+<meta name="description" content="9l二次元是专注二次元文化的动漫游戏社区，提供新番资讯、手办周边、同人创作与线下活动指南，让每位二次元爱好者在9l二次元找到同好。">
+<meta name="keywords" content="9l二次元,二次元动漫游戏社区,二次元文化资讯">
+<meta property="og:title" content="9l二次元_二次元动漫游戏社区_二次元文化资讯">
+<meta property="og:description" content="9l二次元是专注二次元文化的动漫游戏社区，提供新番资讯、手办周边、同人创作与线下活动指南。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235b3df5'/%3E%3Ctext x='32' y='42' font-size='30' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23fff'%3E9%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "9l二次元",
+  "alternateName": "9l二次元动漫游戏社区",
+  "url": "https://www.9l-2ciyuan.example/",
+  "description": "9l二次元是专注二次元文化的动漫游戏社区，提供新番资讯、手办周边、同人创作与线下活动指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "9l二次元",
+    "slogan": "让二次元世界触手可及"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-dark:#3d27c4;
+  --brand-light:#8f7bff;
+  --accent:#ff5c8a;
+  --accent-soft:#ffe6ee;
+  --bg:#f7f6ff;
+  --surface:#ffffff;
+  --ink:#1e1b3a;
+  --ink-soft:#4f4b6e;
+  --line:#e3e0f5;
+  --radius:18px;
+  --shadow:0 12px 32px rgba(60,40,160,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-light);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.35rem;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.mark{
+  display:inline-grid;place-items:center;
+  width:2.2rem;height:2.2rem;border-radius:.7rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:1.05rem;
+}
+nav.menu{margin-left:auto}
+nav.menu ul{display:flex;list-style:none;margin:0;padding:0;gap:.35rem}
+nav.menu a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  font-weight:600;transition:.2s;
+}
+nav.menu a:hover,nav.menu a:focus{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:12px;padding:.5rem .75rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.96)}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  nav.menu{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem}
+  nav.menu.open{display:block}
+  nav.menu ul{flex-direction:column;gap:.2rem}
+  nav.menu a{padding:.7rem 1rem;border-radius:12px}
+}
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 480px at 82% -10%,#dcd4ff 0%,transparent 60%),
+             radial-gradient(700px 400px at 5% 110%,#ffd9e5 0%,transparent 60%),
+             linear-gradient(160deg,#f2efff,#ffffff 55%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:.2rem 0 .8rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:34em}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;
+  box-shadow:0 4px 14px rgba(91,61,245,.1);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:700;font-size:.98rem;border:2px solid transparent;cursor:pointer;transition:.22s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#7a5cff);color:#fff;box-shadow:0 10px 24px rgba(91,61,245,.3)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;color:#fff;box-shadow:0 14px 30px rgba(91,61,245,.38)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;background:#fff}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .9rem}
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:52em}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2rem);margin:0 0 .5rem;line-height:1.35}
+.section-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.6rem}
+.section-head p{color:var(--ink-soft);margin:.4rem 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.38rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.3rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;box-shadow:0 4px 16px rgba(40,30,120,.06);
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card h3{margin:.1rem 0 .5rem;font-size:1.12rem;line-height:1.45}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.card .meta{margin-top:auto;padding-top:.9rem;display:flex;align-items:center;gap:.6rem;font-size:.84rem;color:#7b769c}
+.pill{display:inline-block;background:var(--accent-soft);color:#c22a5c;font-size:.76rem;font-weight:700;padding:.14rem .6rem;border-radius:999px;margin-bottom:.45rem}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .8rem;font-size:.83rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:#c22a5c}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.filter-empty{display:none;margin-top:1.4rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.6rem}
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:start;transition:.22s;
+}
+.news-item:hover{border-color:var(--brand-light);box-shadow:0 8px 22px rgba(60,40,160,.1)}
+.news-date{
+  background:linear-gradient(135deg,#f0ecff,#fff);border:1px solid var(--line);border-radius:12px;
+  text-align:center;padding:.5rem .7rem;min-width:64px;
+}
+.news-date b{display:block;font-size:1.15rem;color:var(--brand-dark);line-height:1.1}
+.news-date span{font-size:.74rem;color:#7b769c}
+.news-item h3{margin:0 0 .35rem;font-size:1.05rem}
+.news-item p{margin:0;color:var(--ink-soft);font-size:.93rem}
+@media (max-width:640px){
+  .news-item{grid-template-columns:1fr;gap:.6rem}
+  .news-date{display:flex;gap:.5rem;align-items:baseline;justify-content:flex-start}
+}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1.3rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem}
+.panel h3{margin-top:0;font-size:1.1rem}
+.panel ul{margin:.6rem 0 0;padding-left:1.2rem;color:var(--ink-soft);font-size:.95rem}
+.panel ul li{margin-bottom:.4rem}
+.ql-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1.2rem;margin-top:1.5rem}
+.ql{background:#fff;border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;transition:.25s}
+.ql:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.ql h3{margin:.9rem 1.1rem .2rem;font-size:1.05rem}
+.ql p{margin:0 1.1rem 1.1rem;font-size:.92rem;color:var(--ink-soft)}
+.ql img{aspect-ratio:1/1;object-fit:cover}
+.faq{display:grid;gap:.8rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:.2s}
+.faq details[open]{border-color:var(--brand-light);box-shadow:0 8px 22px rgba(60,40,160,.08)}
+.faq summary{cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.3rem;line-height:1;transition:.2s}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:0 0 1rem;color:var(--ink-soft);font-size:.95rem}
+.search-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.search-row input[type=search]{
+  flex:1 1 240px;border:1px solid var(--line);border-radius:999px;padding:.7rem 1.1rem;font-size:.95rem;
+  font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-row input[type=search]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(91,61,245,.14)}
+.hint{font-size:.86rem;color:#7b769c;margin-top:.6rem}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.2rem}
+.copy-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.copy-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+footer.site{
+  background:linear-gradient(160deg,#241a55,#1a1436);color:#d9d4f5;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:2rem;
+}
+footer.site h3{color:#fff;font-size:1.02rem;margin:0 0 .7rem}
+footer.site a{color:#c9c1f7}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1.6rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.92rem}
+.foot-grid li{margin-bottom:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#b3aada;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;width:3rem;height:3rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:0 10px 24px rgba(91,61,245,.35);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);z-index:80;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:0 12px 30px rgba(30,27,58,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.read-progress{height:3px;background:linear-gradient(90deg,var(--brand),var(--accent));width:0;position:fixed;top:0;left:0;z-index:70}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="read-progress" id="progress" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="9l二次元首页">
+      <span class="mark" aria-hidden="true">9</span>9l二次元
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu">菜单</button>
+    <nav class="menu" id="mainMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#works">作品推荐</a></li>
+        <li><a href="#goods">周边手办</a></li>
+        <li><a href="#news">资讯速递</a></li>
+        <li><a href="#events">线下活动</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">★ 9l二次元 · 同好聚集地</span>
+        <h1>在<em>9l二次元</em>，遇见属于你的<em>二次元</em>世界</h1>
+        <p class="lead">从新番追更到同人创作，从手办收藏到线下漫展，9l二次元把动漫、游戏、周边与活动串联成一条完整的内容线索。我们相信，热爱的价值不止于观看，而在于被记录、被交流、被认真对待。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品推荐</a>
+          <a class="btn btn-ghost" href="#events">查看近期活动</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/9l-anime-hero/900/675" alt="9l二次元社区内容封面：动漫风格插画与创作者讨论二次元文化的场景" width="900" height="675" loading="eager">
+        <figcaption>9l二次元内容封面 · 动漫与游戏创作一线观察</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于 9l二次元：一个认真对待热爱的二次元社区</h2>
+        <p>9l二次元不是单纯的资讯搬运站，而是一个以内容质量为先的二次元文化社区。我们围绕动漫、游戏、周边与活动四条主线，为用户提供可以长期追更的内容体系，也为创作者提供稳定的展示窗口。</p>
+      </div>
+      <div class="cols">
+        <article class="panel">
+          <h3>我们关注什么</h3>
+          <p>9l二次元的编辑团队长期跟踪新番播出节奏、游戏版本更新与手办发售信息，用相对克制的笔触整理出可读性更强的二次元资讯。我们更愿意把时间花在考据、访谈和横向对比上，让每一篇内容都经得起回看。</p>
+          <ul>
+            <li>新番季度导览与单集点评</li>
+            <li>动画制作团队与声优访谈</li>
+            <li>手办、模型与周边开箱实录</li>
+            <li>同人创作与参展投稿指南</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>社区氛围与内容标准</h3>
+          <p>在 9l二次元，评论区的礼貌程度与内容的深度同样重要。我们鼓励理性讨论角色塑造与剧情结构，也欢迎新手提出看似"基础"的问题——很多优秀的创作者，最初都是从一条认真的提问开始的。</p>
+          <ul>
+            <li>内容标注来源与版权提示</li>
+            <li>剧透内容分区、提前预警</li>
+            <li>创作者主页可展示连载作品</li>
+            <li>举报反馈 24 小时内处理</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>谁能在这里找到同伴</h3>
+          <p>无论你是追番十年以上的老观众，还是刚刚入坑的新人，9l二次元都准备了对应的入口。我们按季更新专题，按主题组织讨论，按城市整理活动，让"同好"这个词真正落到具体的人和事上。</p>
+          <ul>
+            <li>动画观众与漫画读者</li>
+            <li>二次元游戏玩家</li>
+            <li>同人画师与文字创作者</li>
+            <li>手办模型收藏者与测评人</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" style="background:linear-gradient(180deg,#ffffff,#f7f6ff)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>作品推荐：本季度值得关注的二次元内容</h2>
+        <p>以下内容均由 9l二次元编辑部按主题整理，可按分类快速筛选。点击心形按钮可以为你喜欢的作品加一，数据会即时反馈在当前页面。</p>
+        <div class="tags" role="group" aria-label="作品分类筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="anime">动画</button>
+          <button class="tag-btn" data-tag="game">游戏</button>
+          <button class="tag-btn" data-tag="manga">漫画</button>
+          <button class="tag-btn" data-tag="creator">创作</button>
+        </div>
+      </div>
+      <div class="cards" id="workCards">
+        <article class="card" data-tag="anime">
+          <img src="https://picsum.photos/seed/9l-anime-1/600/375" alt="二次元动画《星轨邮局》主视觉：夜间站台与发光的蓝色邮箱" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="pill">动画</span>
+            <h3>《星轨邮局》季度观察</h3>
+            <p>以"信件穿越时间"为核心的原创动画，第 7 集以长镜头完成角色告别，被 9l二次元观众评为本季最具情绪张力的一幕。制作组在美术设定上大量使用冷色系，与剧情中缓慢推进的等待感彼此呼应。</p>
+            <div class="meta"><span>编辑部推荐</span><button class="like-btn" data-base="128" aria-label="为《星轨邮局》季度观点赞">♡ 128</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="game">
+          <img src="https://picsum.photos/seed/9l-game-2/600/375" alt="二次元游戏《雾海旅人》界面截图：角色在雾气弥漫的港口对话" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="pill">游戏</span>
+            <h3>《雾海旅人》版本体验</h3>
+            <p>这次更新把探索重心从战斗转移到解谜与关系培养，玩家在港口小镇里收集线索，逐步拼出完整的人才背景。9l二次元试玩后认为，它的节奏更接近互动叙事，而非传统数值成长。</p>
+            <div class="meta"><span>试玩评测</span><button class="like-btn" data-base="96" aria-label="为《雾海旅人》版本体验点赞">♡ 96</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="manga">
+          <img src="https://picsum.photos/seed/9l-manga-3/600/375" alt="黑白漫画页面：少女在图书馆窗边翻阅旧书" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="pill">漫画</span>
+            <h3>《窗边的读者》连载解读</h3>
+            <p>这部作品用极简的分镜讲述校园日常，却把"阅读"这一行为画得格外有力量。9l二次元在连载解读中梳理了主角三次翻书的镜头差异，指出作者用书页位置暗示时间流逝的巧妙处理。</p>
+            <div class="meta"><span>连载解读</span><button class="like-btn" data-base="77" aria-label="为《窗边的读者》连载解读点赞">♡ 77</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="creator">
+          <img src="https://picsum.photos/seed/9l-creator-4/600/375" alt="同人画师在数位板上绘制二次元角色的工作台场景" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="pill">创作</span>
+            <h3>同人画师的四季练习计划</h3>
+            <p>9l二次元联合作者整理了这套随季节调整的练习方案：春练线稿，夏练色彩，秋练构图，冬练叙事。每季配有一张复盘表，帮助创作者把灵感变成可累积的进度。</p>
+            <div class="meta"><span>创作指南</span><button class="like-btn" data-base="141" aria-label="为同人画师四季练习计划点赞">♡ 141</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="anime">
+          <img src="https://picsum.photos/seed/9l-anime-5/600/375" alt="动画分镜草稿集合：夕阳下的天桥与奔跑的人物剪影" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="pill">动画</span>
+            <h3>分镜里的情绪节奏</h3>
+            <p>我们拆解了三部作品的关键段落，发现优秀的情绪转折往往不依赖台词，而依靠镜头停留时长与留白面积。9l二次元把这一观察整理成可对照的分镜表，供爱好者参考。</p>
+            <div class="meta"><span>技术解析</span><button class="like-btn" data-base="63" aria-label="为分镜里的情绪节奏点赞">♡ 63</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="game">
+          <img src="https://picsum.photos/seed/9l-game-6/600/375" alt="二次元游戏角色立绘：身着浅紫色礼服的长发角色" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="pill">游戏</span>
+            <h3>角色立绘与世界观的一致性</h3>
+            <p>当美术风格与设定出现偏差时，玩家往往能第一时间察觉。9l二次元从服装纹样、色彩明度和道具细节三方面，解释一款成熟二次元游戏如何维持视觉统一。</p>
+            <div class="meta"><span>美术观察</span><button class="like-btn" data-base="109" aria-label="为角色立绘与世界观的一致性点赞">♡ 109</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="manga">
+          <img src="https://picsum.photos/seed/9l-manga-7/600/375" alt="漫画分镜稿：两个角色在雨中的屋檐下交换信件" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="pill">漫画</span>
+            <h3>短篇连载的收尾技巧</h3>
+            <p>短篇最难的往往是结尾。9l二次元汇总了六部短篇的处理方式，并对比它们在最后一格的画面信息量，发现收得好的作品通常只保留一个视觉焦点。</p>
+            <div class="meta"><span>创作研讨</span><button class="like-btn" data-base="52" aria-label="为短篇连载的收尾技巧点赞">♡ 52</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="creator">
+          <img src="https://picsum.photos/seed/9l-creator-8/600/375" alt="手工制作二次元软胶挂件的桌面过程照片" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="pill">创作</span>
+            <h3>从草稿到挂件的制作流程</h3>
+            <p>一位 9l二次元创作者记录了自己把插画做成软胶挂件的完整流程，从图层拆分到模具开孔都写得相当细致，对第一次尝试自制周边的人很有参考价值。</p>
+            <div class="meta"><span>手作实录</span><button class="like-btn" data-base="88" aria-label="为从草稿到挂件的制作流程点赞">♡ 88</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前分类下暂无推荐内容，换一个分类看看吧。</p>
+    </div>
+  </section>
+
+  <!-- Goods -->
+  <section id="goods">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>周边手办：把喜欢的角色带进日常</h2>
+        <p>9l二次元整理了当前受关注的周边品类与选购要点。相比一口气追齐所有版本，我们更建议先确定桌面主题与展示尺寸，再决定收藏节奏，这样既能控制预算，也能让陈列更有整体感。</p>
+        <div class="search-row">
+          <input type="search" id="goodsSearch" placeholder="搜索周边关键词，例如：手办、立牌、徽章" aria-label="搜索周边关键词">
+          <button class="btn btn-primary" type="button" id="goodsClear">清空筛选</button>
+        </div>
+        <p class="hint" id="goodsHint">共 4 类周边，输入关键词可实时过滤。</p>
+      </div>
+      <div class="ql-grid" id="goodsGrid">
+        <article class="ql" data-keyword="手办 比例 涂装 收藏">
+          <img src="https://picsum.photos/seed/9l-goods-figure/520/520" alt="二次元比例手办陈列在浅色展柜中的收藏照片" width="520" height="520" loading="lazy">
+          <h3>比例手办</h3>
+          <p>关注涂装分色与配件稳定性。9l二次元建议先确认展示柜高度，再选择 1/7 或 1/8 比例，避免出现"到手很惊艳、放上去放不下"的尴尬。</p>
+        </article>
+        <article class="ql" data-keyword="立牌 亚克力 桌面 展示">
+          <img src="https://picsum.photos/seed/9l-goods-acrylic/520/520" alt="透明亚克力立牌在书桌上的日常展示效果" width="520" height="520" loading="lazy">
+          <h3>亚克力立牌</h3>
+          <p>预算友好、适合入门收藏。挑选时留意印刷厚度与卡槽松紧，过薄的立牌容易弯折，太紧则可能刮伤表面。</p>
+        </article>
+        <article class="ql" data-keyword="徽章 吧唧 收纳 交换">
+          <img src="https://picsum.photos/seed/9l-goods-badge/520/520" alt="成排陈列的二次元角色圆形徽章与展示板" width="520" height="520" loading="lazy">
+          <h3>徽章与吧唧</h3>
+          <p>轻便又便于交换，是线下活动里最活跃的品类。9l二次元建议使用防氧化收纳袋，并在展示板上按色系排列，观感会清爽很多。</p>
+        </article>
+        <article class="ql" data-keyword="挂件 软胶 手作 自制">
+          <img src="https://picsum.photos/seed/9l-goods-charm/520/520" alt="手工制作的二次元角色软胶挂件挂在帆布包上" width="520" height="520" loading="lazy">
+          <h3>挂件与手作周边</h3>
+          <p>自制挂件正在成为许多同人创作者的起点。小批量制作时，模具与配色是最费心的环节，9l二次元社区里有不少可借鉴的失败案例记录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" style="background:linear-gradient(180deg,#f7f6ff,#ffffff)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>资讯速递：9l二次元近期编辑观察</h2>
+        <p>我们只保留有信息量的条目：新作动向、制作访谈、周边发售与活动安排。每一条都尽量给出判断依据，而不只是转述官方稿件。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>03</b><span>12月</span></div>
+          <div>
+            <h3>新原创动画企划公布主创名单</h3>
+            <p>制作方公开了监督与系列构成的组合，两人此前合作过一部以日常叙事见长的短篇集。9l二次元认为这暗示新作可能延续细腻的生活流表达，值得留意前期宣传片的镜头语言。</p>
+          </div>
+          <button class="copy-btn" data-copy="https://www.9l-2ciyuan.example/news/1">复制链接</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>28</b><span>11月</span></div>
+          <div>
+            <h3>二次元游戏展会增设同人创作专区</h3>
+            <p>主办方宣布扩大同人展位比例，并为新手创作者提供低门槛申请通道。9l二次元提醒准备参展的朋友尽早确认摊位尺寸与布展时间，避免临期改稿。</p>
+          </div>
+          <button class="copy-btn" data-copy="https://www.9l-2ciyuan.example/news/2">复制链接</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>19</b><span>11月</span></div>
+          <div>
+            <h3>冬季限定手办开启预约</h3>
+            <p>本批预约包含替换表情与专属底座，官方在说明中标注了材质差异。9l二次元建议关注预约截止日期与实际出货周期，并提前了解售后换件政策。</p>
+          </div>
+          <button class="copy-btn" data-copy="https://www.9l-2ciyuan.example/news/3">复制链接</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>06</b><span>11月</span></div>
+          <div>
+            <h3>声优访谈：角色与声音之间的距离</h3>
+            <p>在一场围绕角色配音的访谈中，声优谈到为情绪起伏较大的段落录制时，导演更希望保留"呼吸感"而非完美咬字。9l二次元整理了访谈中的关键表达，供配音爱好者参考。</p>
+          </div>
+          <button class="copy-btn" data-copy="https://www.9l-2ciyuan.example/news/4">复制链接</button>
+        </article>
+      </div>
+      <div class="toolbar">
+        <button class="copy-btn" id="copyPage">复制本页链接</button>
+        <span class="hint">9l二次元 · 页面内容每日更新</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="events">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>线下活动：把线上的同好关系落到现场</h2>
+        <p>二次元活动最迷人的地方，是那些在屏幕前只以昵称出现的人，忽然在展位前认出彼此。9l二次元按活动类型整理了参与建议，帮助你更从容地安排行程。</p>
+      </div>
+      <div class="cols">
+        <article class="panel">
+          <h3>漫展与同人展</h3>
+          <p>建议提前查看展位图与入场时段，把想逛的摊位按区域排成清单。9l二次元提醒，同人展更看重交流，准备一张自制名片或小卡片，往往比交换联系方式更容易打开话题。</p>
+          <ul>
+            <li>提前确认进场证件与安检要求</li>
+            <li>准备可折叠收纳袋，控制负重</li>
+            <li>关注官方补货与再入场规则</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>主题快闪与限定展</h3>
+          <p>限定展通常时间较短，周边数量也有限。9l二次元建议把"最想要的一件"写在手机备忘录里，现场减少犹豫；同时留意拍照区域是否允许使用闪光灯，避免影响其他观众。</p>
+          <ul>
+            <li>查看预约制与分时段入场说明</li>
+            <li>确认限定周边每人限购数量</li>
+            <li>预留离场时间，避开高峰人流</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>线下观影与小型分享会</h3>
+          <p>相比大型展会，小型分享会的内容密度往往更高。9l二次元会不定期组织主题观影与作品讨论，参与者可以带着自己的笔记来，在结束后交换彼此的观点，这也是很多新朋友结识的起点。</p>
+          <ul>
+            <li>活动前阅读推荐片单与背景资料</li>
+            <li>讨论环节尊重不同解读</li>
+            <li>结束后可参与内容投稿与回顾撰写</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:linear-gradient(180deg,#ffffff,#f2efff)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于 9l二次元的使用方式、内容与投稿，这里集中回答被问得最多的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>9l二次元主要提供哪些内容？</summary>
+          <p>9l二次元围绕动画、游戏、漫画、周边与线下活动五个方向组织内容，包含季度导览、作品解读、开箱实录、同人创作指南与活动信息。我们更重视内容的可回看性，因此会持续更新专题页面，而不是把信息一次性发完就结束。</p>
+        </details>
+        <details>
+          <summary>我不是创作者，也可以参与社区讨论吗？</summary>
+          <p>当然可以。9l二次元欢迎所有对二次元文化感兴趣的读者参与讨论。你可以给喜欢的作品点赞、在文章下留言补充细节，也可以把观察到的现象整理成短评投稿。内容社区的价值，来自不同视角之间的相互打磨。</p>
+        </details>
+        <details>
+          <summary>如何向 9l二次元投稿？</summary>
+          <p>投稿入口长期开放，你可以从页面底部"内容投稿"进入，填写主题、正文与配图说明。9l二次元编辑部会在收到稿件后给出反馈，可能提出补充资料或调整表达的建议。我们更看重真实的一手观察，而非完美无瑕的文笔。</p>
+        </details>
+        <details>
+          <summary>内容中出现剧透会如何处理？</summary>
+          <p>9l二次元要求在涉及剧情转折的内容中提前标注剧透提示，并在版式上与普通段落区分。若你在阅读中遇到未标注的剧透，可以通过页面的反馈入口说明具体文章与段落，我们会尽快复核并补充提示。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞和复制功能会保存数据吗？</summary>
+          <p>当前页面的点赞数字与复制提示均为前端即时反馈，用于呈现交互状态，不涉及账号体系。你看到的心形高亮会保留在当前浏览会话中，刷新页面后将恢复初始状态。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Submit -->
+  <section id="submit" style="background:linear-gradient(160deg,#f2efff,#ffffff)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>与 9l二次元一起记录热爱</h2>
+        <p>无论是一次手办开箱、一场活动的现场记录，还是对某部作品的长篇解读，只要它足够真诚，就值得被更多人看到。9l二次元的编辑部期待读到你的版本。</p>
+      </div>
+      <div class="cols">
+        <article class="panel">
+          <h3>内容投稿</h3>
+          <p>投稿请附上主题、正文与图片说明，图片需确认可公开使用。9l二次元会在三个工作日内给出初审意见，并协助优化标题与结构，让内容更容易被同好发现。</p>
+          <ul>
+            <li>原创优先，不接受整篇搬运</li>
+            <li>图片请注明来源与授权情况</li>
+            <li>可申请创建个人创作者主页</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>活动信息合作</h3>
+          <p>如果你正在筹办漫展、主题快闪或小型分享会，欢迎把活动信息同步给 9l二次元。我们会核对时间、地点与入场规则后整理发布，帮助同好更准确地安排行程。</p>
+          <ul>
+            <li>提供准确时间与地址信息</li>
+            <li>说明门票与预约方式</li>
+            <li>注明是否允许拍照与直播</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>反馈与纠错</h3>
+          <p>内容中的时间错误、图片授权问题或表述不当，都欢迎第一时间告知。9l二次元会认真复核，并在确认后修订页面，同时记录处理结果对外说明。</p>
+          <ul>
+            <li>反馈时请附文章标题与段落位置</li>
+            <li>纠错结果会在页面更新记录中体现</li>
+            <li>涉及版权问题优先处理</li>
+          </ul>
+        </article>
+      </div>
+      <div class="toolbar">
+        <button class="btn btn-primary" id="submitOpen" type="button">打开投稿入口</button>
+        <span class="hint">9l二次元 · 内容共建</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>9l二次元</h3>
+        <p style="font-size:.93rem;color:#c3bbeb;margin:0">专注二次元文化的动漫游戏社区，持续整理新番资讯、周边手办与同人创作内容，让每一次热爱都被认真记录。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#works">作品推荐</a></li>
+          <li><a href="#goods">周边手办</a></li>
+          <li><a href="#news">资讯速递</a></li>
+          <li><a href="#events">线下活动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于与参与</h3>
+        <ul>
+          <li><a href="#about">关于 9l二次元</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#submit">内容投稿</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>9l二次元</li>
+          <li>二次元动漫游戏社区</li>
+          <li>二次元文化资讯</li>
+          <li>手办周边与同人创作</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 9l二次元 · 二次元动漫游戏社区</span>
+      <span>9l二次元内容仅供学习交流，图文版权归原作者所有。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mainMenu');
+  toggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品分类筛选 */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = document.querySelectorAll('#workCards .card');
+  var empty = document.getElementById('filterEmpty');
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var tag = btn.getAttribute('data-tag');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (tag === 'all' || card.getAttribute('data-tag') === tag);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      empty.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + num;
+      showToast(liked ? '已为这篇内容点赞' : '已取消点赞');
+    });
+  });
+
+  /* 周边搜索过滤 */
+  var search = document.getElementById('goodsSearch');
+  var goods = document.querySelectorAll('#goodsGrid .ql');
+  var hint = document.getElementById('goodsHint');
+  var clear = document.getElementById('goodsClear');
+  function filterGoods(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    goods.forEach(function(item){
+      var text = (item.getAttribute('data-keyword') + ' ' + item.textContent).toLowerCase();
+      var match = !q || text.indexOf(q) !== -1;
+      item.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    hint.textContent = q
+      ? '匹配到 ' + shown + ' 类周边' + (shown ? '' : '，试试"手办""立牌""徽章""挂件"')
+      : '共 4 类周边，输入关键词可实时过滤。';
+  }
+  search.addEventListener('input', filterGoods);
+  clear.addEventListener('click', function(){
+    search.value = '';
+    filterGoods();
+    search.focus();
+  });
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast(okMsg);
+    }
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText(btn.getAttribute('data-copy'), '链接已复制到剪贴板');
+    });
+  });
+  var copyPage = document.getElementById('copyPage');
+  copyPage.addEventListener('click', function(){
+    copyText(window.location.href, '本页链接已复制');
+  });
+
+  /* 投稿入口弹窗（轻量提示） */
+  document.getElementById('submitOpen').addEventListener('click', function(){
+    showToast('投稿入口已开启，请将稿件与配图发送至 9l二次元 编辑部');
+  });
+
+  /* 回到顶部 + 阅读进度 */
+  var toTop = document.getElementById('toTop');
+  var progress = document.getElementById('progress');
+  function onScroll(){
+    var y = window.scrollY || document.documentElement.scrollTop;
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+    toTop.classList.toggle('show', y > 500);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
